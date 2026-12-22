@@ -10,5 +10,10 @@ weights/
 *.onnx
 datasets/
 *.zip
+.agents/
+.opencode/
+.copilot/
+AGENTS.md
+GEMINI.md
 .DS_Store
 Thumbs.db
